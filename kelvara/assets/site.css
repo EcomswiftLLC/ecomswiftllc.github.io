@@ -40,7 +40,7 @@ p { margin: 0; }
 .nav a { color: var(--ash); text-decoration: none; font-size: .95rem; padding: 10px; border-radius: var(--r-small); min-height: 44px; display: inline-flex; align-items: center; }
 .nav a:hover { color: var(--paper); }
 .nav a[aria-current="page"] { color: var(--paper); text-decoration: underline; text-decoration-color: var(--tungsten); text-underline-offset: 6px; }
-@media (max-width: 560px) { .nav .opt { display: none; } }
+@media (max-width: 560px) { .site-header .wrap { padding-top: 6px; padding-bottom: 6px; } .brand { width: 100%; } .nav { margin-left: -10px; } .nav .opt { display: none; } }
 
 /* hero */
 .hero .wrap { display: grid; grid-template-columns: 1fr; gap: 40px; padding-top: 56px; padding-bottom: 48px; align-items: center; }
@@ -49,12 +49,14 @@ p { margin: 0; }
 .hero .facts { list-style: none; padding: 0; margin: 32px 0 0; display: flex; flex-wrap: wrap; gap: 10px 28px; color: var(--ash); font-size: .98rem; }
 .hero .facts li { display: inline-flex; align-items: center; gap: 8px; }
 .hero .facts svg { color: var(--tungsten); flex: none; }
-.status { display: inline-flex; align-items: center; gap: 10px; margin-top: 32px; padding: 10px 16px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: .95rem; color: var(--paper); }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: 32px; }
+.textlink { display: inline-flex; align-items: center; min-height: 44px; }
+.status { display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: .95rem; color: var(--paper); }
 .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--tungsten); }
 
 /* the Kelvin dial: brand mark with a temperature scale around it */
-.dial { position: relative; width: min(100%, 420px); aspect-ratio: 1; margin: 0 auto; }
-.dial .mark { position: absolute; inset: 9%; width: 82%; height: 82%; }
+.dial { position: relative; width: min(100%, 440px); aspect-ratio: 1; margin: 0 auto; }
+.dial .mark { position: absolute; inset: -6%; width: 112%; height: 112%; }
 .dial .scale { position: absolute; inset: 0; width: 100%; height: 100%; }
 .dial text { font-family: var(--body); font-size: 3.4px; fill: var(--ash); letter-spacing: .02em; }
 @media (prefers-reduced-motion: no-preference) {
@@ -75,6 +77,7 @@ p { margin: 0; }
 .section-body > * + * { margin-top: 18px; }
 .section-body h3 { margin-top: 32px; }
 .band { background: var(--slate); }
+.section > .wrap.wrap-block { display: block; padding-top: 0; }
 .plate-section .wrap { padding-top: 0; padding-bottom: 72px; }
 
 /* the panels: an inspector-style definition list */
